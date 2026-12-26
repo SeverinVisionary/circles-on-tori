@@ -1,0 +1,4 @@
+cover ok N=6 brick,3,5,0 tiles=15 perms=3
+N=6 f=0.400405 tiles=15 perms=3 subsets=2002 dropped=1928 kept=74 count_ok=true sym_skipped=54 open=20 unfinished=0 leaves=7 nodes=1021 treenodes=52 maxtree=11 lps=42 lpkill=2 cpu=0.0 wall=0.0
+N=6 m=0.4004055486 contacts=[12] tiles=15 open=20 boxes=7 UNMATCHED=0 per_packing=[7] images=7 MISSING=0 max_dev=0.000879 R=[0.01299] | json: R=[0.00992] multipliers=True stress=True
+RESULT 6 OK

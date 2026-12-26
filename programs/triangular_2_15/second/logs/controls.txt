@@ -1,0 +1,41 @@
+(1) f = optimum + 2e-6, boxes 1e-5: nothing may remain
+ N 5 f 0.3961456 open 19 treenodes 49 leaves 0 PASS
+ N 6 f 0.3779666 open 8 treenodes 8 leaves 0 PASS
+ N 8 f 0.3333354 open 54 treenodes 150 leaves 0 PASS
+ N 10 f 0.2917996 open 1262 treenodes 7806 leaves 0 PASS
+ N 11 f 0.2886772 open 24 treenodes 26 leaves 0 PASS
+ N 14 f 0.2520219 open 82227 treenodes 996575 leaves 0 PASS
+ N 15 f 0.2500021 open 1295 treenodes 2139 leaves 0 PASS
+(2) planted defects: the check must fail
+ N 8 forbidden distance 0.001 too large in the cuts : leaves 0 count_ok true rejected: PASS (RESULT 8 FAIL)
+ N 8 linear rows 0.01 too strong : leaves 0 count_ok true rejected: PASS (RESULT 8 FAIL)
+ N 8 one tile left out : leaves 3 count_ok false rejected: PASS (AssertionError)
+ N 8 one box line deleted from the log: rejected: PASS (AssertionError)
+ N 8 one contact deleted from the certificate: rejected: PASS (AssertionError)
+ N 10 forbidden distance 0.001 too large in the cuts : leaves 0 count_ok true rejected: PASS (RESULT 10 FAIL)
+ N 10 linear rows 0.01 too strong : leaves 0 count_ok true rejected: PASS (RESULT 10 FAIL)
+ N 10 one tile left out : leaves 4 count_ok false rejected: PASS (AssertionError)
+ N 10 one box line deleted from the log: rejected: PASS (AssertionError)
+ N 10 one contact deleted from the certificate: rejected: PASS (AssertionError)
+ N 11 forbidden distance 0.001 too large in the cuts : leaves 0 count_ok true rejected: PASS (RESULT 11 FAIL)
+ N 11 linear rows 0.01 too strong : leaves 138 count_ok true rejected: PASS (RESULT 11 FAIL)
+ N 11 one tile left out : leaves 20 count_ok false rejected: PASS (AssertionError)
+ N 11 one box line deleted from the log: rejected: PASS (AssertionError)
+ N 11 one contact deleted from the certificate: rejected: PASS (AssertionError)
+(3) tracked valid sets
+ N 2 sets 120 followed to a leaf 120 two points in one tile (set not usable below the tile diameter) 0 lost 0 PASS
+ N 3 sets 120 followed to a leaf 120 two points in one tile (set not usable below the tile diameter) 0 lost 0 PASS
+ N 4 sets 120 followed to a leaf 120 two points in one tile (set not usable below the tile diameter) 0 lost 0 PASS
+ N 5 sets 120 followed to a leaf 120 two points in one tile (set not usable below the tile diameter) 0 lost 0 PASS
+ N 6 sets 120 followed to a leaf 120 two points in one tile (set not usable below the tile diameter) 0 lost 0 PASS
+ N 7 sets 120 followed to a leaf 120 two points in one tile (set not usable below the tile diameter) 0 lost 0 PASS
+ N 8 sets 120 followed to a leaf 120 two points in one tile (set not usable below the tile diameter) 0 lost 0 PASS
+ N 9 sets 120 followed to a leaf 120 two points in one tile (set not usable below the tile diameter) 0 lost 0 PASS
+ N 10 sets 120 followed to a leaf 120 two points in one tile (set not usable below the tile diameter) 0 lost 0 PASS
+ N 11 sets 120 followed to a leaf 120 two points in one tile (set not usable below the tile diameter) 0 lost 0 PASS
+ N 12 sets 120 followed to a leaf 120 two points in one tile (set not usable below the tile diameter) 0 lost 0 PASS
+ N 14 sets 120 followed to a leaf 120 two points in one tile (set not usable below the tile diameter) 0 lost 0 PASS
+ N 15 sets 120 followed to a leaf 120 two points in one tile (set not usable below the tile diameter) 0 lost 0 PASS
+(4) the tracking of (3) does react to the defects (losses expected)
+ defect 1 sets 600 lost 496 PASS
+ defect 2 sets 600 lost 509 PASS

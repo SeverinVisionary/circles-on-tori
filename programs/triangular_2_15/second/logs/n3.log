@@ -1,0 +1,4 @@
+N=3 f=0.57735 tiles=9 perms=1 subsets=28 dropped=26 kept=2 count_ok=true sym_skipped=1 open=1 unfinished=0 leaves=1 nodes=9 treenodes=1 maxtree=1 lps=0 lpkill=0 cpu=0.0 wall=0.0
+P 161 1 1 done
+L 161 S 0 -0.000000001 0.000000001 -0.000000001 0.000000001 5 0.333333176 0.333333646 0.333332708 0.333333646 7 0.666666353 0.666667292 0.666666354 0.666667292
+END

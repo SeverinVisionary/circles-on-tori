@@ -1,0 +1,3 @@
+N=8 m=0.3333333333 contacts=[21] tiles=16 open=54 boxes=3 UNMATCHED=0 per_packing=[3] images=3 MISSING=0 max_dev=0.000083 R=[0.00654] | json: R=[0.00556] multipliers=True stress=True
+RESULT 8 OK
+N=8 f=0.333333 tiles=16 perms=3 subsets=6435 dropped=6265 kept=170 sym_skipped=116 open=54 unfinished=0 leaves=3 nodes=9067 treenodes=150 lps=80 lpkill=3 count_ok=true cpu=0.3 slices=3

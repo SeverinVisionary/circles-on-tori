@@ -1,0 +1,12 @@
+PASS N=15 f=0.250001 above the optimum: RESULT N=15 f=0.250001 slice=0/1 COMPLETE surviving patterns 0 boxes 0 undecided 0
+PASS N=15 engine defect "threshold too large by 1/4000": IMAGES N=15 T=24: 180 images, lost 180; 0 of 0 boxes contain a packing LOST
+PASS N=15 engine defect "shifts wrong by 1/4000": IMAGES N=15 T=24: 180 images, lost 180; 0 of 0 boxes contain a packing LOST
+PASS N=15 unchanged: VERIFIED N=15 T=24: d(15)^2 = 0.0625, 1 optimal packing(s)
+PASS N=15 wrong symmetry (two tiles exchanged): REJECTED listed permutation is no symmetry
+PASS N=15 hole in the tiling (one vertex moved by 2000 units): REJECTED an edge has no partner
+PASS N=15 missing case (one finished pattern deleted): REJECTED patterns missing
+PASS N=15 one box deleted: REJECTED number of boxes
+PASS N=15 one contact deleted: REJECTED pair 14,13 too close
+PASS N=15 one point moved: REJECTED contact 1,0 is not exact
+PASS N=15 negative multipliers: REJECTED negative multiplier
+CONTROLS OK

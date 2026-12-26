@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Circles in a World Without Edges: complete proof and programs"
+message: "If you use this work, please cite it as below."
+type: dataset
+version: "1.0"
+authors:
+  - given-names: Hanyu
+    family-names: Yang
+    orcid: "https://orcid.org/0009-0005-0419-4070"
+abstract: >-
+  The optimal packings of N equal circles on a flat torus, for N = 9 to 18 on the square torus and for N = 8, 10, 11, 14, 15, 17, 18 and 20 on the triangular one. The arguments, the programs and the text were produced by large language models (Claude, by Anthropic), directed by the author, and reviewed by such models. No person has checked the proof. It has not been peer reviewed.
+keywords:
+  - circle packing
+  - flat torus
+  - computer-assisted proof
+license:
+  - CC-BY-4.0
+  - MIT

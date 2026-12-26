@@ -1,0 +1,5 @@
+stars 29, search nodes 601, point sets through the origin 36, classes up to translations and D4: 3
+ class: vertex kinds {'3^2.4.3.4': 4, '3^3.4^2': 8, '3^6': 2, '4^4': 2} translations in the symmetry group 1 point group order 8 symmetry group order 8
+ class: vertex kinds {'3^2.4.3.4': 8, '3^3.4^2': 8} translations in the symmetry group 2 point group order 4 symmetry group order 8
+ class: vertex kinds {'3^2.4.3.4': 16} translations in the symmetry group 4 point group order 8 symmetry group order 32
+certificate packings are the classes [1, 2, 3] ALL CLASSES MET

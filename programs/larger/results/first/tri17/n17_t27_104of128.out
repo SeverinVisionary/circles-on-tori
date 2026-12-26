@@ -1,0 +1,5 @@
+TILES 78d27b229334a5977d484c0f6fe1ca7db2c4809393f9e3569ddac3fd574dd508 SOURCE c9df51fa2205dbb0170fcb71527efa6a4ed5106c96d12f0e0c4923b3d21bc883
+torus N=17 f=0.229699 T=27 F2=950468926351758 pairs=486 sym=12 mut=0 WID=4096 | patterns 5311735 covered 54400 PART | nodes 171935, open 15916, canonical 1412, cpu 9.69 s
+trees 1412/1412: cpu 43.7 s, nodes 162827, mean 0.0310 sd 0.1614 s, median 0.0071 p90 0.0477 p99 0.4739 max 4.971 | all 1412 trees: 0.0121 +- 0.0017 core-h
+linear step: 272275 programs, 143 refutations, 39561 cuts, 0 rejected by the exact check
+RESULT N=17 f=0.229699 slice=104/128 COMPLETE surviving patterns 0 boxes 0 undecided 0

@@ -1,0 +1,2 @@
+PASS sq N=17 f=0.245117 above the optimum: 128 slices complete, boxes left 0
+   patterns covered 67863915

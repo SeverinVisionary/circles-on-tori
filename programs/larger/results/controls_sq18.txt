@@ -1,0 +1,15 @@
+sq N=18: 18 patterns contain a best packing
+PASS sq N=18 engine "unchanged": IMAGES N=18 T=28: 144 images, lost 0; 18 of 19 boxes contain a packing OK
+PASS sq N=18 engine "threshold too large by 1/4000": IMAGES N=18 T=28: 144 images, lost 144; 0 of 0 boxes contain a packing LOST
+PASS sq N=18 engine "shifts wrong by 1/4000": IMAGES N=18 T=28: 144 images, lost 144; 0 of 0 boxes contain a packing LOST
+PASS sq N=18 unchanged: VERIFIED N=18 T=28: d(18)^2 = 0.0590730148023941, 1 optimal packing(s)
+PASS sq N=18 wrong symmetry (two tiles exchanged): REJECTED listed permutation is no symmetry
+PASS sq N=18 hole in the tiling (one vertex moved by 2000 units): REJECTED an edge has no partner
+PASS sq N=18 one finished pattern deleted: REJECTED patterns missing
+PASS sq N=18 one box list deleted: REJECTED number of boxes
+PASS sq N=18 one box moved: REJECTED box of pattern 80214431 is not matched
+PASS sq N=18 one slice missing: REJECTED slices missing
+PASS sq N=18 one contact deleted: REJECTED pair 17,11 too close
+PASS sq N=18 one point moved: REJECTED contact 3,1 is not exact
+PASS sq N=18 negative multipliers: REJECTED negative multiplier
+CONTROLS sq 18 OK

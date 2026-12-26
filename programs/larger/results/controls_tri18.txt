@@ -1,0 +1,15 @@
+tri N=18: 3 patterns contain a best packing
+PASS tri N=18 engine "unchanged": IMAGES N=18 T=27: 216 images, lost 0; 6 of 6 boxes contain a packing OK
+PASS tri N=18 engine "threshold too large by 1/4000": IMAGES N=18 T=27: 216 images, lost 216; 0 of 0 boxes contain a packing LOST
+PASS tri N=18 engine "shifts wrong by 1/4000": IMAGES N=18 T=27: 216 images, lost 216; 0 of 0 boxes contain a packing LOST
+PASS tri N=18 unchanged: VERIFIED N=18 T=27: d(18)^2 = 0.0526315789473684, 1 optimal packing(s)
+PASS tri N=18 wrong symmetry (two tiles exchanged): REJECTED listed permutation is no symmetry
+PASS tri N=18 hole in the tiling (one vertex moved by 2000 units): REJECTED an edge has no partner
+PASS tri N=18 one finished pattern deleted: REJECTED boxes without pattern
+PASS tri N=18 one box list deleted: REJECTED number of boxes
+PASS tri N=18 one box moved: REJECTED box of pattern 262143 is not matched
+PASS tri N=18 one slice missing: REJECTED slices missing
+PASS tri N=18 one contact deleted: REJECTED pair 17,16 too close
+PASS tri N=18 one point moved: REJECTED pair 1,0 too close
+PASS tri N=18 negative multipliers: REJECTED negative multiplier
+CONTROLS tri 18 OK

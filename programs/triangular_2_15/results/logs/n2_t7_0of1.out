@@ -1,0 +1,5 @@
+TILES 92c157bde0d656085f35891d4df57f9088c41314db848d77410480ce0eceab86 SOURCE e48709f6f349672ce485620a3b11fc88c520861cd560a9286b969a0a03c06a1d
+torus N=2 f=0.577350 T=7 F2=6004793187857931 pairs=126 sym=6 mut=0 WID=65536 | patterns 6 covered 6 OK | nodes 6, open 6, canonical 1, cpu 0.00 s
+trees 1/1: cpu 0.0 s, nodes 0, mean 0.0000 sd 0.0000 s, median 0.0000 p90 0.0000 p99 0.0000 max 0.000 | all 1 trees: 0.0000 +- 0.0000 core-h
+linear step: 0 programs, 0 refutations, 0 cuts, 0 rejected by the exact check
+RESULT N=2 f=0.577350 slice=0/1 COMPLETE surviving patterns 1 boxes 1 undecided 0

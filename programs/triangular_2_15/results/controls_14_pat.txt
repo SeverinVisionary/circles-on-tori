@@ -1,0 +1,5 @@
+$ engine/controls_pat.py DIR 14 0.2520198 24        (2 CPU minutes)
+N=14: 27 patterns contain a best packing
+PASS N=14 engine "unchanged": IMAGES N=14 T=24: 168 images, lost 0; 28 of 31 boxes contain a packing OK
+PASS N=14 engine "threshold too large by 1/4000": IMAGES N=14 T=24: 168 images, lost 168; 0 of 0 boxes contain a packing LOST
+PASS N=14 engine "shifts wrong by 1/4000": IMAGES N=14 T=24: 168 images, lost 168; 0 of 0 boxes contain a packing LOST

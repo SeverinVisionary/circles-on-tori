@@ -1,0 +1,62 @@
+PASS N=5 f=0.396144 above the optimum: RESULT N=5 f=0.396144 slice=0/1 COMPLETE surviving patterns 0 boxes 0 undecided 0
+PASS N=5 engine defect "threshold too large by 1/4000": IMAGES N=5 T=9: 60 images, lost 60; 0 of 0 boxes contain a packing LOST
+PASS N=5 engine defect "shifts wrong by 1/4000": IMAGES N=5 T=9: 60 images, lost 60; 0 of 0 boxes contain a packing LOST
+PASS N=5 engine defect "angle 120 for 60 degrees": IMAGES N=5 T=9: 60 images, lost 24; 1 of 3016 boxes contain a packing LOST
+PASS N=5 unchanged: VERIFIED N=5 T=9: d(5)^2 = 0.156929669182746, 1 optimal packing(s)
+PASS N=5 wrong symmetry (two tiles exchanged): REJECTED listed permutation is no symmetry
+PASS N=5 hole in the tiling (one vertex moved by 2000 units): REJECTED an edge has no partner
+PASS N=5 missing case (one finished pattern deleted): REJECTED patterns missing
+PASS N=5 one box deleted: REJECTED number of boxes
+PASS N=5 one contact deleted: REJECTED pair 4,3 too close
+PASS N=5 one point moved: REJECTED contact 1,0 is not exact
+PASS N=5 negative multipliers: REJECTED negative multiplier
+CONTROLS OK
+PASS N=6 f=0.377965 above the optimum: RESULT N=6 f=0.377965 slice=0/1 COMPLETE surviving patterns 0 boxes 0 undecided 0
+PASS N=6 engine defect "threshold too large by 1/4000": IMAGES N=6 T=12: 72 images, lost 72; 0 of 0 boxes contain a packing LOST
+PASS N=6 engine defect "shifts wrong by 1/4000": IMAGES N=6 T=12: 72 images, lost 72; 0 of 0 boxes contain a packing LOST
+PASS N=6 engine defect "angle 120 for 60 degrees": IMAGES N=6 T=12: 72 images, lost 72; 0 of 14 boxes contain a packing LOST
+PASS N=6 unchanged: VERIFIED N=6 T=12: d(6)^2 = 0.142857142857143, 1 optimal packing(s)
+PASS N=6 wrong symmetry (two tiles exchanged): REJECTED listed permutation is no symmetry
+PASS N=6 hole in the tiling (one vertex moved by 2000 units): REJECTED an edge has no partner
+PASS N=6 missing case (one finished pattern deleted): REJECTED boxes without pattern
+PASS N=6 one box deleted: REJECTED number of boxes
+PASS N=6 one contact deleted: REJECTED pair 5,4 too close
+PASS N=6 one point moved: REJECTED contact 1,0 is not exact
+PASS N=6 negative multipliers: REJECTED negative multiplier
+CONTROLS OK
+PASS N=8 f=0.333334 above the optimum: RESULT N=8 f=0.333334 slice=0/1 COMPLETE surviving patterns 0 boxes 0 undecided 0
+PASS N=8 engine defect "threshold too large by 1/4000": IMAGES N=8 T=13: 96 images, lost 96; 0 of 0 boxes contain a packing LOST
+PASS N=8 engine defect "shifts wrong by 1/4000": IMAGES N=8 T=13: 96 images, lost 96; 0 of 0 boxes contain a packing LOST
+PASS N=8 unchanged: VERIFIED N=8 T=13: d(8)^2 = 0.111111111111111, 1 optimal packing(s)
+PASS N=8 wrong symmetry (two tiles exchanged): REJECTED listed permutation is no symmetry
+PASS N=8 hole in the tiling (one vertex moved by 2000 units): REJECTED an edge has no partner
+PASS N=8 missing case (one finished pattern deleted): REJECTED boxes without pattern
+PASS N=8 one box deleted: REJECTED number of boxes
+PASS N=8 one contact deleted: REJECTED pair 7,5 too close
+PASS N=8 one point moved: REJECTED contact 1,0 is not exact
+PASS N=8 negative multipliers: REJECTED negative multiplier
+CONTROLS OK
+PASS N=10 f=0.291798 above the optimum: RESULT N=10 f=0.291798 slice=0/1 COMPLETE surviving patterns 0 boxes 0 undecided 0
+PASS N=10 engine defect "threshold too large by 1/4000": IMAGES N=10 T=16: 120 images, lost 120; 0 of 0 boxes contain a packing LOST
+PASS N=10 engine defect "shifts wrong by 1/4000": IMAGES N=10 T=16: 120 images, lost 120; 0 of 0 boxes contain a packing LOST
+PASS N=10 unchanged: VERIFIED N=10 T=16: d(10)^2 = 0.0851457844873238, 1 optimal packing(s)
+PASS N=10 wrong symmetry (two tiles exchanged): REJECTED listed permutation is no symmetry
+PASS N=10 hole in the tiling (one vertex moved by 2000 units): REJECTED an edge has no partner
+PASS N=10 missing case (one finished pattern deleted): REJECTED patterns missing
+PASS N=10 one box deleted: REJECTED number of boxes
+PASS N=10 one contact deleted: REJECTED pair 9,7 too close
+PASS N=10 one point moved: REJECTED contact 1,0 is not exact
+PASS N=10 negative multipliers: REJECTED negative multiplier
+CONTROLS OK
+PASS N=11 f=0.288676 above the optimum: RESULT N=11 f=0.288676 slice=0/1 COMPLETE surviving patterns 0 boxes 0 undecided 0
+PASS N=11 engine defect "threshold too large by 1/4000": IMAGES N=11 T=17: 132 images, lost 132; 0 of 0 boxes contain a packing LOST
+PASS N=11 engine defect "shifts wrong by 1/4000": IMAGES N=11 T=17: 132 images, lost 132; 0 of 0 boxes contain a packing LOST
+PASS N=11 unchanged: VERIFIED N=11 T=17: d(11)^2 = 0.0833333333333333, 1 optimal packing(s)
+PASS N=11 wrong symmetry (two tiles exchanged): REJECTED listed permutation is no symmetry
+PASS N=11 hole in the tiling (one vertex moved by 2000 units): REJECTED an edge has no partner
+PASS N=11 missing case (one finished pattern deleted): REJECTED boxes without pattern
+PASS N=11 one box deleted: REJECTED number of boxes
+PASS N=11 one contact deleted: REJECTED pair 10,8 too close
+PASS N=11 one point moved: REJECTED contact 1,0 is not exact
+PASS N=11 negative multipliers: REJECTED negative multiplier
+CONTROLS OK

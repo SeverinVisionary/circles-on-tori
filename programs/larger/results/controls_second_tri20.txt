@@ -1,0 +1,9 @@
+(1) f = optimum + 2e-6, boxes 1e-5: nothing may remain
+(2) planted defects: the check must fail
+ N 20 one box line deleted from the log: rejected: PASS (AssertionError)
+ N 20 one contact deleted from the certificate: rejected: PASS (AssertionError)
+(3) tracked valid sets
+ N 20 sets 120 followed to a leaf 120 two points in one tile (set not usable below the tile diameter) 0 lost 0 PASS
+(4) the tracking of (3) does react to the defects (losses expected)
+ defect 1 sets 120 lost 93 PASS
+ defect 2 sets 120 lost 114 PASS

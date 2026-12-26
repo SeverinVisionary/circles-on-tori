@@ -1,0 +1,2 @@
+PASS tri N=18 f=0.229416 above the optimum: 64 slices complete, boxes left 0
+   patterns covered 3124550

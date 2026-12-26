@@ -1,0 +1,4 @@
+cover ok N=4 brick,3,3,0 tiles=9 perms=1
+N=4 f=0.4999999 tiles=9 perms=1 subsets=56 dropped=48 kept=8 count_ok=true sym_skipped=4 open=4 unfinished=0 leaves=4 nodes=45 treenodes=4 maxtree=1 lps=0 lpkill=0 cpu=0.0 wall=0.0
+N=4 m=0.5000000000 contacts=[12] tiles=9 open=4 boxes=4 UNMATCHED=0 per_packing=[4] images=4 MISSING=0 max_dev=0.000001 R=[0.03571] | json: R=[0.025] multipliers=True stress=True
+RESULT 4 OK

@@ -1,0 +1,4 @@
+cover ok N=11 brick,4,6,1/2 tiles=24 perms=3
+N=11 f=0.305448 tiles=24 perms=3 subsets=1144066 dropped=1141231 kept=2835 count_ok=true sym_skipped=2089 open=746 unfinished=0 leaves=22 nodes=232289 treenodes=3444 maxtree=223 lps=2385 lpkill=170 cpu=5.9 wall=2.6
+N=11 m=0.3054480945 contacts=[25] tiles=24 open=746 boxes=22 UNMATCHED=0 per_packing=[22] images=17 MISSING=0 max_dev=0.000749 R=[0.00202] | json: R=[0.00181] multipliers=True stress=True
+RESULT 11 OK

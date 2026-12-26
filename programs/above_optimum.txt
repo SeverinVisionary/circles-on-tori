@@ -1,0 +1,38 @@
+# First program, threshold f slightly above the optimum: no pattern and no box is left, in all eighteen cases.
+# torus  N  threshold f  patterns left  boxes left  file with the output or its summary
+square      9  0.343725  0  0  square_5_16/results/controls.txt
+square     10  0.316229  0  0  square_5_16/results/controls.txt
+square     11  0.305450  0  0  square_5_16/results/controls.txt
+square     12  0.300464  0  0  square_5_16/results/controls.txt
+square     13  0.278150  0  0  below
+square     14  0.276180  0  0  square_5_16/results/controls.txt
+square     15  0.274875  0  0  square_5_16/results/controls.txt
+square     16  0.258821  0  0  below
+square     17  0.245117  0  0  larger/results/above/sq17.txt
+square     18  0.243050  0  0  larger/results/above/sq18.txt
+triangular  8  0.333334  0  0  triangular_2_15/results/controls_small.txt
+triangular 10  0.291798  0  0  triangular_2_15/results/controls_small.txt
+triangular 11  0.288676  0  0  triangular_2_15/results/controls_small.txt
+triangular 14  0.252022  0  0  below
+triangular 15  0.250001  0  0  triangular_2_15/results/controls_15.txt
+triangular 17  0.229700  0  0  larger/results/above/tri17.txt
+triangular 18  0.229416  0  0  larger/results/above/tri18.txt
+triangular 20  0.218219  0  0  larger/results/above/tri20.txt
+
+# square torus, 13 circles
+torus N=13 f=0.278150 T=22 F2=5574906085562152 pairs=440 sym=2 mut=0 WID=8192 | patterns 293930 covered 293930 OK | nodes 523502, open 103477, canonical 51874, cpu 21.25 s
+trees 51874/51874: cpu 1287.3 s, nodes 4025590, mean 0.0248 sd 0.1747 s, median 0.0028 p90 0.0321 p99 0.4015 max 12.690 | all 51874 trees: 0.3576 +- 0.0111 core-h
+linear step: 32081897 programs, 22361 refutations, 2694730 cuts, 4 rejected by the exact check
+RESULT N=13 f=0.278150 slice=0/1 COMPLETE surviving patterns 0 boxes 0 undecided 0
+
+# square torus, 16 circles
+torus N=16 f=0.258821 T=24 F2=4827015874796046 pairs=432 sym=4 mut=0 WID=8192 | patterns 490314 covered 490314 OK | nodes 988681, open 111453, canonical 28066, cpu 96.21 s
+trees 28066/28066: cpu 242.5 s, nodes 450405, mean 0.0086 sd 0.0270 s, median 0.0024 p90 0.0176 p99 0.1042 max 1.308 | all 28066 trees: 0.0673 +- 0.0013 core-h
+linear step: 4763400 programs, 402 refutations, 184306 cuts, 9 rejected by the exact check
+RESULT N=16 f=0.258821 slice=0/1 COMPLETE surviving patterns 0 boxes 0 undecided 0
+
+# triangular torus, 14 circles
+torus N=14 f=0.252022 T=24 F2=1144185569725396 pairs=432 sym=2 mut=0 WID=8192 | patterns 1144066 covered 1144066 OK | nodes 1434188, open 80718, canonical 40480, cpu 92.78 s
+trees 40480/40480: cpu 1554.5 s, nodes 3431873, mean 0.0384 sd 0.3903 s, median 0.0029 p90 0.0453 p99 0.6412 max 56.497 | all 40480 trees: 0.4318 +- 0.0218 core-h
+linear step: 38330481 programs, 25652 refutations, 2971756 cuts, 3 rejected by the exact check
+RESULT N=14 f=0.252022 slice=0/1 COMPLETE surviving patterns 0 boxes 0 undecided 0
